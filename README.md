@@ -26,7 +26,7 @@ python3 final.py
 
 ##  Scenarios
 
-### 🔹 Scenario 1 — Basic Delivery
+###  Scenario 1 — Basic Delivery
 
 ```bash
 ros2 topic pub --once /scenario std_msgs/msg/String "data: 'S1'"
