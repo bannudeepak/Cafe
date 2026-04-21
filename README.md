@@ -1,13 +1,13 @@
 #  French Door Café Robot (ROS 2)
 
-## 🚀 Overview
+##  Overview
 
 This project simulates a café service robot using ROS 2.
 The robot navigates between **home, kitchen, and tables** using Nav2 and executes different delivery scenarios such as confirmation, cancellation, and multi-table servicing.
 
 ---
 
-## 🛠️ Setup & Execution
+##  Setup & Execution
 
 ### 1. Launch Simulation
 
@@ -24,7 +24,7 @@ python3 final.py
 
 ---
 
-## 🎯 Scenarios
+##  Scenarios
 
 ### 🔹 Scenario 1 — Basic Delivery
 
@@ -35,7 +35,7 @@ ros2 topic pub --once /order std_msgs/msg/String "data: 'table1'"
 
 ---
 
-### 🔹 Scenario 2 — Full Confirmation Flow
+###  Scenario 2 — Full Confirmation Flow
 
 ```bash
 ros2 topic pub --once /scenario std_msgs/msg/String "data: 'S2'"
@@ -46,7 +46,7 @@ ros2 topic pub --once /confirm std_msgs/msg/Bool "data: true"   # table
 
 ---
 
-### 🔹 Scenario 3 — Kitchen Confirmation Only
+###  Scenario 3 — Kitchen Confirmation Only
 
 ```bash
 ros2 topic pub --once /scenario std_msgs/msg/String "data: 'S3'"
@@ -56,7 +56,7 @@ ros2 topic pub --once /confirm std_msgs/msg/Bool "data: true"
 
 ---
 
-### 🔹 Scenario 4 — Cancel Anytime
+###  Scenario 4 — Cancel Anytime
 
 ```bash
 ros2 topic pub --once /scenario std_msgs/msg/String "data: 'S4'"
@@ -66,7 +66,7 @@ ros2 topic pub --once /cancel std_msgs/msg/Bool "data: true"
 
 ---
 
-### 🔹 Scenario 5 — Multi-Table Delivery
+###  Scenario 5 — Multi-Table Delivery
 
 ```bash
 ros2 topic pub --once /scenario std_msgs/msg/String "data: 'S5'"
@@ -77,7 +77,7 @@ ros2 topic pub --once /confirm std_msgs/msg/Bool "data: true"   # each table
 
 ---
 
-### 🔹 Scenario 6 — Skip Table (Timeout)
+###  Scenario 6 — Skip Table (Timeout)
 
 ```bash
 ros2 topic pub --once /scenario std_msgs/msg/String "data: 'S6'"
@@ -88,7 +88,7 @@ ros2 topic pub --once /confirm std_msgs/msg/Bool "data: true"   # kitchen
 
 ---
 
-### 🔹 Scenario 7 — Cancel Specific Table
+###  Scenario 7 — Cancel Specific Table
 
 ```bash
 ros2 topic pub --once /scenario std_msgs/msg/String "data: 'S7'"
@@ -101,7 +101,7 @@ ros2 topic pub --once /confirm std_msgs/msg/Bool "data: true"            # table
 
 ---
 
-## 📌 Notes
+##  Notes
 
 * Replace `table1`, `table2`, etc., based on your setup
 * Ensure Nav2 is fully running before executing scenarios
@@ -111,7 +111,7 @@ ros2 topic pub --once /confirm std_msgs/msg/Bool "data: true"            # table
 
 ---
 
-## 🧠 Features
+##  Features
 
 * Autonomous navigation using Nav2
 * Multi-goal task execution
@@ -119,7 +119,7 @@ ros2 topic pub --once /confirm std_msgs/msg/Bool "data: true"            # table
 * Flexible scenario-based workflow
 
 
-## 📸 Screenshots
+##  Screenshots
 
-### 🌍 Gazebo Simulation
+###  Gazebo Simulation
 ![Gazebo](images/gazebo.png)
