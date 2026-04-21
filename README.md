@@ -118,3 +118,8 @@ ros2 topic pub --once /confirm std_msgs/msg/Bool "data: true"            # table
 * Real-time command handling via ROS topics
 * Flexible scenario-based workflow
 
+
+## 📸 Screenshots
+
+### 🌍 Gazebo Simulation
+![Gazebo](images/gazebo.png)
